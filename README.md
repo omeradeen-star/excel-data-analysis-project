@@ -234,8 +234,6 @@ Adeen_final_project.xlsx
 │
 └── Sheet: Pivot Charts
     └── Visual charts derived from pivot table
-```
-
 ---
 
 ## 🚀 Future Improvements
